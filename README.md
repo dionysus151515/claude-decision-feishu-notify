@@ -53,6 +53,7 @@ source ~/.zshrc
 ## 4. 使用
 
 ```bash
+# 新建终端窗口使用
 codex-watch
 # 或
 claude-watch
