@@ -1,0 +1,2 @@
+# Copy to config.yaml and fill your own webhook URL.
+feishu_webhook_url: ""

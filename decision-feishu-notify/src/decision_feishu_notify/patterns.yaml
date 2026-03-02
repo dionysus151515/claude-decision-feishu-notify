@@ -1,0 +1,27 @@
+# Regex lists are compiled with re.IGNORECASE.
+prompt_patterns:
+  - '(?:\b(?:yes/no|y/n)\b|^\s*(?:\d+[\.\)]\s*)?(?:yes|no)\b)'
+  - '\b(?:approve|approval|allow|deny|reject)\b'
+  - '\b(?:confirm|confirmation|need\s+input|requires?\s+input)\b'
+  - '\b(?:do you want to|would you like to|continue|proceed)\b'
+  - '(?:\[\s*y\s*/\s*n\s*\]|\[\s*yes\s*/\s*no\s*\]|\(\s*y\s*/\s*n\s*\)|\(\s*yes\s*/\s*no\s*\))'
+  - '(?:是否继续|需要确认|批准|拒绝|允许)'
+
+standalone_decision_patterns:
+  - '^\s*(?:yes|no)\s*$'
+
+numbered_decision_patterns:
+  - '^\s*(?:[>\-*]\s*)?\d+[\.\)]\s*(?:yes|no)\b'
+
+action_keywords:
+  - 'enter'
+  - 'type'
+  - 'input'
+  - 'choose'
+  - 'select'
+  - 'option'
+
+# Format: "left,right". Prompt matches if both words appear on the same line.
+pair_keywords:
+  - 'yes,no'
+  - 'approve,deny'

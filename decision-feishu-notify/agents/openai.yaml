@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: Decision Feishu Notify
+  short_description: Send Feishu webhook alerts when terminal agents wait for approval input.
+  default_prompt: Set up Feishu webhook notifications for Codex or Claude yes/no decision prompts.

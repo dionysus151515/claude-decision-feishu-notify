@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "decision-feishu-notify"
+version = "0.1.0"
+description = "Send Feishu webhook alerts when terminal agents wait for decision input."
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+agent-watch = "decision_feishu_notify.agent_watch:console_main"
+codex-watch = "decision_feishu_notify.agent_watch:codex_watch_main"
+claude-watch = "decision_feishu_notify.agent_watch:claude_watch_main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+decision_feishu_notify = ["patterns.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
